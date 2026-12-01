@@ -1,0 +1,15 @@
+Chromium 133.0.6943.0 headless · AMD EPYC 9V74 80-Core Processor · 9 logical CPUs · 10 GiB visible
+WebGL renderer ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver) · render buffer 865 × 443 · viewport 1440 × 980 at DPR 1
+First pointer turn 70.5° · load rose 4.92 cm · brake held
+Pointer drag crossed ±180° monotonically to 234.9°; shaft, both index marks, rope and load stayed in phase
+The live grip interrupted a running full-turn demonstration
+Cutaway and orthographic switches preserved shaft angle; 360° traces measured 100.53 cm and 25.13 cm, then shortened on reverse
+Radius and load preview/apply, origin reset, keyboard step and top stop passed
+Steady forces, work with losses, trial capture, force diagram, and mute control passed
+turn · 100 frames · p50 50.0 ms · p95 83.4 ms · draw CPU p95 1.6 ms
+cutaway · 62 frames · p50 83.3 ms · p95 166.6 ms · draw CPU p95 1.6 ms
+Standalone production assets served at /mechanics-workshop/wheel-and-axle/ and completed an offline reload and 3D quarter-turn
+390 × 844 touch simulation · render buffer 320 × 322 · drag, touchcancel, brake, projection switch, and quarter-turn controls passed
+1920 × 1080 classroom viewport and reduced-motion controls passed
+No uncaught page exceptions in the desktop, mobile, or classroom runs
+Forced lost pointer capture and viewport resize both ended the live crank gesture and engaged the brake.
